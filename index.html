@@ -1,11 +1,10 @@
 <!DOCTYPE html>
 <html lang="cs">
-<head>
-<meta charset="utf-8">
+<head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>czechrepublic.ai</title>
 <meta name="description" content="Naučte se AI. Vyberte, co už umíte, a hned uvidíte vhodné kurzy, i ty s příspěvkem úřadu práce.">
-<meta name="claude:search" content="Web czechrepublic.ai: kurzy AI pro úplné začátečníky, mírně pokročilé a pokročilé, kurzy s příspěvkem úřadu práce s výpočtem doplatku, čeští AI tvůrci a jejich videa, ceny akcií AI firem a AI Box.">
+<meta name="claude:search" content="Web czechrepublic.ai: kurzy AI pro úplné začátečníky, mírně pokročilé a pokročilé, kurzy s příspěvkem úřadu práce s výpočtem doplatku, stránka Stát a AI s bezpečnostním doporučením NÚKIB, pravidly pro školy a státními projekty, čeští a slovenští AI tvůrci, žebříček podle odběratelů, graf akcií AI firem a AI Box.">
 <link rel="icon" href="mark.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Sans:wght@400;600&display=swap">
 <style>
@@ -31,10 +30,12 @@ a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 header .w{display:flex;align-items:center;gap:8px 24px;min-height:64px}
 header img{height:38px;width:auto;display:block}
+.lg{display:flex;align-items:center;gap:16px}
+.yt{display:flex;align-items:center;gap:7px;min-height:44px;color:var(--ink);text-decoration:none;font-size:15px;font-weight:600}.yt:hover{color:var(--blue)}
 nav{display:flex;margin-left:auto}
 nav a{color:var(--ink);text-decoration:none;padding:12px;font-size:16px;white-space:nowrap}
 nav a.on{color:var(--blue);box-shadow:inset 0 -3px 0 var(--red)}
-@media(max-width:760px){header{position:static}header .w{display:block;padding-block:10px 0}nav{overflow-x:auto;margin:6px -20px 0;padding:0 8px}}
+@media(max-width:760px){header{position:static}header .w{display:block;padding-block:10px 0}nav{flex-wrap:wrap;margin:6px -12px 0}nav a{flex:none}}
 .sec{padding-block:52px}
 .soft{background:var(--soft);border-block:1px solid var(--line)}
 .two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:44px;align-items:start}
@@ -79,9 +80,23 @@ details p{padding-bottom:16px;color:var(--mut)}
 .vid{display:block;border-top:1px solid var(--line);padding:16px 0;color:var(--ink);text-decoration:none}
 .vid:hover h3{color:var(--blue)}
 .vid h3{font-size:21px;margin:2px 0 4px}
-.akc table{width:100%;border-collapse:collapse;font-size:16px;margin:12px 0}
-.akc td{border-top:1px solid var(--line);padding:8px 0}
-.akc td+td{text-align:right;white-space:nowrap;padding-left:10px;font-variant-numeric:tabular-nums}
+.akc{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:20px;margin-top:24px}
+.akc.bez{grid-template-columns:minmax(0,1fr)}
+@media(max-width:860px){.akc{grid-template-columns:minmax(0,1fr)}.akc .panel{padding:14px 8px}}
+.grf{position:relative}.grf>svg{width:100%;height:auto;display:block;touch-action:pan-y}
+.grf>svg text{font:14px 'IBM Plex Sans',system-ui,sans-serif;fill:var(--mut)}
+.tip{position:absolute;top:0;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 20px #0002;padding:10px 12px;font-size:14px;pointer-events:none;width:max-content}
+.tip span{display:flex;align-items:center;gap:7px;margin-top:4px}.tip i{font-style:normal;margin-left:auto;padding-left:14px;font-variant-numeric:tabular-nums}
+@media(max-width:700px){.tip{position:static;width:auto;box-shadow:none;border-width:1px 0 0;border-radius:0}}
+.fir{display:grid;gap:10px;align-content:space-between}
+.fr{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:8px;padding:10px 14px;line-height:1.35;background:#fff}
+.fr>div>b,.fr>div>span{display:block}.fr span{font-size:15px;color:var(--mut);font-variant-numeric:tabular-nums}.fr b{font-size:16px}.zm{flex:none;margin-left:auto;text-align:right;white-space:nowrap}.zn{flex:none;font-family:'IBM Plex Sans',system-ui,sans-serif}
+.zeb{width:100%;border-collapse:collapse;margin-top:18px;line-height:1.35}
+.zeb th{text-align:left;font-size:15px;color:var(--mut);padding:6px 12px 6px 0}.zeb td{border-top:1px solid var(--line);padding:11px 12px 11px 0;vertical-align:top}
+.zeb td:first-child{width:62px;color:var(--mut);font-variant-numeric:tabular-nums}.zeb td:last-child,.zeb th:last-child{width:42%;padding-right:0}
+.zeb a{font-weight:600}.zeb small{display:block;font-size:15px;color:var(--mut)}.zeb em{font-style:normal;font-size:14px;color:var(--mut)}
+.zeb td b{font-variant-numeric:tabular-nums}.zeb i{display:block;height:8px;border-radius:0 4px 4px 0;background:var(--gb);margin-top:5px}
+.dop img{width:calc(100% + 44px);margin:-22px -22px 4px;aspect-ratio:16/9;object-fit:cover;border-radius:7px 7px 0 0;display:block;max-width:none}.dop h3{font-size:20px;line-height:1.2}
 .up{color:var(--ok)}.dn{color:var(--red)}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:0 28px;margin-top:16px}
 .list div{border-top:1px solid var(--line);padding:12px 0}
@@ -89,24 +104,35 @@ details p{padding-bottom:16px;color:var(--mut)}
 .photo{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:8px}
 footer{background:var(--soft);color:var(--mut);border-top:1px solid var(--line);padding:26px 0;font-size:15px}
 footer .w{display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap}
+.src{font-size:15px;line-height:1.5;color:var(--mut);margin-top:auto}
+.tag{align-self:flex-start;font-size:15px;font-weight:600;line-height:1.3;color:var(--blue)}
+.tag.ok{color:var(--ok)}.tag.w8{color:#8F5B0B}
+.alert{border:2px solid var(--red);background:#fff;border-radius:8px;padding:24px;display:grid;gap:10px;align-content:start}
+.sec[id]{scroll-margin-top:66px}
 </style>
 </head>
 <body>
 <div class="top"><span class="upd"></span>Web ještě ladíme.</div>
 <header><div class="w">
-<a href="#domu" aria-label="czechrepublic.ai, domů"><img src="https://static.wixstatic.com/media/51e714_97eb36eb0c314d7ab6cf17edae2fae8f~mv2.png" alt="czechrepublic.ai"></a>
-<nav id="nav" aria-label="Hlavní menu"><a href="#domu">Domů</a><a href="#kurzy">Kurzy</a><a href="#urad-prace">Úřad práce</a><a href="#tvurci">Videa</a><a href="#ai-box">AI Box</a></nav>
+<div class="lg"><a href="#domu" aria-label="czechrepublic.ai, domů"><img src="https://static.wixstatic.com/media/51e714_97eb36eb0c314d7ab6cf17edae2fae8f~mv2.png" alt="czechrepublic.ai"></a>
+<a class="yt" hidden target="_blank" rel="noopener" aria-label="Náš kanál na YouTube"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="15" fill="#D7141A"/><path d="M12 9.2v11.6l9.4-5.8z" fill="#fff"/></svg><span>YouTube</span></a></div>
+<nav id="nav" aria-label="Hlavní menu"><a href="#domu">Domů</a><a href="#kurzy">Kurzy</a><a href="#urad-prace">Úřad práce</a><a href="#stat">Stát a AI</a><a href="#tvurci">Tvůrci a videa</a><a href="#ai-box">AI Box</a></nav>
 </div></header>
 <main id="app"></main>
 <footer><div class="w">
-<span>czechrepublic.ai · AI Box vyrábí <a href="https://enginery.ai">enginery.ai</a></span>
+<span>czechrepublic.ai · AI Box vyrábí <a href="https://headless-oyckqyqfolz-growsign-1408.wix-site-host.com">enginery.ai</a></span>
 <span>Nábytek s AI Boxem: Growsign s.r.o. · IČO 01552523</span>
 </div></footer>
 <script>
 {
-let T=[],C=[],NET=[],AK=null,OV='';
-// Profil se ukáže jen tvůrcům, jejichž id je v seznamu SOUHLAS.
-const SOUHLAS=[];const ok=id=>SOUHLAS.includes(id);
+let T=[],C=[],NET=[],AK=null,OV='',AH=null,DOP=[],TAB=null;
+// Na verejnem webu se profil ukaze jen tvurcum, jejichz id je v seznamu SOUHLAS.
+// Adresa naseho kanalu na YouTube. Kdyz je prazdna, ikona vedle loga se neukaze.
+const YT='https://www.youtube.com/@czechrepublic_ai';
+if(YT){const y=document.querySelector('.yt');y.href=YT;y.hidden=false}
+const VEREJNY=true;
+const SOUHLAS=[];
+const ok=id=>!VEREJNY||SOUHLAS.includes(id);
 const F={
 1:'<circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="17" cy="20" r="2.6" fill="currentColor"/><circle cx="31" cy="20" r="2.6" fill="currentColor"/><path d="M15 29q9 8 18 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
 2:'<circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="17" cy="21" r="5" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="31" cy="21" r="5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M22 21h4" stroke="currentColor" stroke-width="2.5"/><path d="M17 32h14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
@@ -137,7 +163,36 @@ const vids=()=>T.flatMap(t=>t.videos.filter(v=>v.u||ok(t.id)).map(v=>({...v,s:ok
 const vid=v=>`<a class="vid" href="${v.u?e(v.u):'#'+v.id}" ${v.u?X:''}><span class="sm mut">${e(v.n)} · ${e(v.d)}</span><h3>${e(v.t)}</h3>${v.s?`<p class="mut">${e(v.s)}</p>`:''}</a>`;
 const tvc=t=>`<a class="card" href="#${t.id}"><h3>${e(t.name)}</h3><p class="sm mut">${e(t.type)}</p><p>${e(t.short)}</p></a>`;
 const cz=x=>Math.abs(x).toLocaleString('cs-CZ',{minimumFractionDigits:2,maximumFractionDigits:2});
-const akcie=()=>AK?`<div class="panel akc"><h3>Akcie 5 největších AI firem</h3><table>${AK.firmy.map(x=>`<tr><td><b>${e(x.n)}</b></td><td>${cz(x.cena)} $</td><td class="${x.zmena<0?'dn':'up'}">${x.zmena<0?'−':'+'}${cz(x.zmena)} %</td></tr>`).join('')}</table><p class="sm mut">Závěrečné ceny z ${e(dt(AK.datum))}, změna za den. Pět firem s největší tržní hodnotou. Není to investiční doporučení.</p></div>`:'';
+const BR={GOOGL:['G','#2a78d6','#fff'],MSFT:['M','#eb6834','#0C0E10'],NVDA:['N','#1baf7a','#0C0E10'],AMZN:['A','#eda100','#0C0E10'],SPCX:['X','#4a3aa7','#fff']};
+const br=x=>BR[x.t]||[x.n[0],'#6B7078','#fff'];
+const zn=(x,z=36)=>{const [a,c,f]=br(x);return `<svg class="zn" width="${z}" height="${z}" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="${c}"/><text x="18" y="25" text-anchor="middle" font-size="20" font-weight="600" fill="${f}">${e(a)}</text></svg>`};
+const pr=(x,n=2)=>`<b class="${x<0?'dn':'up'}">${x<0?'▼':'▲'} ${Math.abs(x).toLocaleString('cs-CZ',{minimumFractionDigits:n,maximumFractionDigits:n})} %</b>`;
+const hist=()=>{if(!AK||!AH)return null;const d=AH.dny.slice(),nov=AK.datum>d[d.length-1];const f=AK.firmy.filter(x=>AH.ceny[x.t]&&AH.ceny[x.t].length===d.length).map(x=>{const c=AH.ceny[x.t].slice();if(nov)c.push(x.cena);return{...x,c}});if(nov)d.push(AK.datum);const od=Math.max(0,d.length-22);return f.length?{d:d.slice(od),f:f.map(x=>{const c=x.c.slice(od);return{...x,c,p:c.map(v=>(v/c[0]-1)*100)}})}:null};
+let GR=null;
+const graf=()=>{const H=hist();if(!H)return '';const W=innerWidth<700?350:660,V=W<400?300:350,L=60,R=W-46,O=14,D=V-34,vs=H.f.flatMap(x=>x.p),st=5,a=Math.floor(Math.min(0,...vs)/st)*st,b=Math.ceil(Math.max(0,...vs)/st)*st,n=H.d.length,ms=H.d.map(s=>+new Date(s)),X0=i=>L+(R-L)*(ms[i]-ms[0])/(ms[n-1]-ms[0]),Y=v=>O+(D-O)*(b-v)/(b-a),kr=(b-a)/st>7?10:5;
+ const T0=[];for(let v=Math.ceil(a/kr)*kr;v<=b;v+=kr)T0.push(v);
+ const K=H.f.map(x=>({x,y:Y(x.p[n-1])})).sort((p,q)=>p.y-q.y);K.forEach((k,i)=>{k.z=i?Math.max(k.y,K[i-1].z+25):k.y});const pz=K[K.length-1].z-(D-6);if(pz>0)for(let i=K.length-1,m=D-6;i>=0;i--){K[i].z=Math.min(K[i].z,m);m=K[i].z-25}
+ GR={H,X0,Y,W,L,R,O,D,n};const kd=s=>{const [,m,d]=s.split('-').map(Number);return d+'. '+m+'.'};
+ return `<div class="grf"><svg viewBox="0 0 ${W} ${V}" role="img" aria-label="Graf: o kolik procent se změnily akcie od ${e(dt(H.d[0]))}. ${H.f.map(x=>e(x.n)+' '+x.p[n-1].toFixed(1).replace('.',',')+' %').join(', ')}.">
+${T0.map(v=>`<line x1="${L}" x2="${R}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v?'#E6E8E4':'#8b9097'}"/><text x="${L-8}" y="${Y(v)+5}" text-anchor="end">${v>0?'+':v<0?'−':''}${Math.abs(v)} %</text>`).join('')}
+${[0,Math.round((n-1)/2),n-1].map((i,k)=>`<text x="${X0(i)}" y="${V-8}" text-anchor="${['start','middle','end'][k]}">${kd(H.d[i])}</text>`).join('')}
+${H.f.map(x=>`<polyline points="${x.p.map((v,i)=>X0(i).toFixed(1)+','+Y(v).toFixed(1)).join(' ')}" fill="none" stroke="${br(x)[1]}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`).join('')}
+${K.map(k=>{const [t,c,f]=br(k.x);return `<path d="M${R} ${k.y}L${R+12} ${k.z}" stroke="${c}" stroke-width="1.5"/><rect x="${R+12}" y="${k.z-11}" width="22" height="22" rx="6" fill="${c}"/><text x="${R+23}" y="${k.z+5}" text-anchor="middle" style="fill:${f};font-weight:600">${e(t)}</text>`}).join('')}
+<g class="kr" hidden></g></svg><div class="tip" hidden></div></div>`};
+const grafMys=()=>{const g=document.querySelector('.grf');if(!g||!GR)return;const s=g.querySelector('svg'),k=g.querySelector('.kr'),t=g.querySelector('.tip'),pryc=()=>{k.innerHTML='';t.hidden=true};k.removeAttribute('hidden');
+ s.onpointermove=s.onpointerdown=v=>{const q=s.getBoundingClientRect(),{H,X0,Y,W,L,R,O,D,n}=GR,x=(v.clientX-q.left)*W/q.width,i=H.d.reduce((m,_,j)=>Math.abs(X0(j)-x)<Math.abs(X0(m)-x)?j:m,0);
+ k.innerHTML=`<line x1="${X0(i)}" x2="${X0(i)}" y1="${O}" y2="${D}" stroke="#50555D"/>`+H.f.map(f=>`<circle cx="${X0(i)}" cy="${Y(f.p[i])}" r="4.5" fill="${br(f)[1]}" stroke="#fff" stroke-width="2"/>`).join('');
+ t.innerHTML=`<b>${e(dt(H.d[i]))}</b>`+H.f.slice().sort((a,b)=>b.p[i]-a.p[i]).map(f=>`<span>${zn(f,18)} ${e(f.n)}<i>${cz(f.c[i])} $</i></span>`).join('');t.hidden=false;
+ const px=X0(i)*q.width/W,sir=t.offsetWidth;t.style.left=Math.max(0,Math.min(q.width-sir,px>q.width/2?px-sir-12:px+12))+'px'};s.onpointerleave=pryc};
+const akcie=()=>{if(!AK)return '';const H=hist(),m=t=>{const x=H&&H.f.find(f=>f.t===t);return x?x.p[x.p.length-1]:null};return `<section class="w sec"><h2>Jak se daří AI firmám na burze</h2><p class="lead">${H?`O kolik procent se akcie změnily od ${e(dt(H.d[0]))}. Přejeďte po grafu a uvidíte cenu v každém dni.`:'Závěrečné ceny pěti největších firem.'}</p>
+<div class="akc${H?'':' bez'}">${H?`<div class="panel">${graf()}</div>`:''}<div class="fir">${AK.firmy.map(x=>`<div class="fr">${zn(x,40)}<div><b>${e(x.n)}</b><span>${cz(x.cena)} $</span></div><div class="zm"><span>za den ${pr(x.zmena)}</span>${m(x.t)==null?'':`<span>za měsíc ${pr(m(x.t),1)}</span>`}</div></div>`).join('')}</div></div>
+<p class="sm mut" style="margin-top:14px">Pět firem s největší tržní hodnotou. Závěrečné ceny z ${e(dt(AK.datum))}. Barevné značky jsou naše, nejsou to oficiální loga. Není to investiční doporučení.</p></section>`};
+const cis=x=>x.toLocaleString('cs-CZ');
+const zeb=(R,od=0)=>`<table class="zeb"><thead><tr><th>Pořadí</th><th>Kanál</th><th>Odběratelé</th></tr></thead><tbody>${R.map(([n,s,j,o,u],i)=>`<tr><td>${od+i+1}</td><td><a href="${e(u)}" ${X}>${e(n)}</a>${j==='sk'?' <em>slovensky</em>':''}<small>${e(o)}</small></td><td><b>${cis(s)}</b><i style="width:${Math.max(1.5,s/TAB.r[0][1]*100)}%"></i></td></tr>`).join('')}</tbody></table>`;
+const zebr=()=>TAB?`<section class="w sec" id="zebricek"><h2>Kdo má nejvíc odběratelů</h2><p class="lead">Kanály na YouTube v češtině a slovenštině, které se AI věnují hlavně nebo často. Stav k ${e(dt(TAB.datum))}</p>
+${zeb(TAB.r.slice(0,10))}${TAB.r.length>10?`<details><summary>Ukázat další místa, 11 až ${TAB.r.length}</summary>${zeb(TAB.r.slice(10),10)}</details>`:''}
+<p class="sm mut" style="margin-top:14px">Čísla jsou zaokrouhlená tak, jak je ukazuje YouTube. Instagram a TikTok v nich nejsou. Chybí vám tu někdo? Přehled doplňujeme.</p></section>`:'';
+const dop=()=>{const L=DOP.map(d=>{const t=T.find(x=>x.id===d.id);if(!t)return null;const V=t.videos.filter(v=>v.u).sort((a,b)=>b.iso.localeCompare(a.iso)),v=V.find(x=>d.u&&x.u.includes(d.u.slice(-11)))||V[0];return v&&{t,v}}).filter(Boolean).sort((a,b)=>a.t.name.localeCompare(b.t.name,'cs'));return L.length?`<div class="grid">${L.map(({t,v})=>{const y=/(?:v=|youtu\.be\/)([\w-]{11})/.exec(v.u),o=(TAB?.r||[]).find(r=>t.name.startsWith(r[0]));return `<a class="card dop" href="${e(v.u)}" ${X}>${y?`<img src="https://i.ytimg.com/vi/${y[1]}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">`:''}<b>${e(t.name)}</b>${o?`<span class="sm mut">${e(o[3])}</span>`:''}<h3>${e(v.t)}</h3></a>`}).join('')}</div>`:''};
 
 const home=()=>`
 <section class="soft" style="border-top:0"><div class="w sec two">
@@ -149,12 +204,14 @@ const home=()=>`
 <ol><li>Otevřete <a href="https://chatgpt.com" ${X}>ChatGPT</a>, <a href="https://claude.ai" ${X}>Claude</a> nebo <a href="https://gemini.google.com" ${X}>Gemini</a>. Některé chtějí nejdřív registraci.</li>
 <li>Opište tam tuhle větu:<div class="say">Mám doma brambory, vejce a cibuli. Co z toho uvařím za půl hodiny? Napiš to jednoduše, krok za krokem.</div></li>
 <li>Pak napište, co chcete jinak. Třeba: „Udělej to bez vajec.“</li></ol>
-<p class="sm mut" style="margin-top:14px">AI se někdy splete. Nepište jí hesla, rodná čísla ani čísla karet.</p></div>
+<p class="sm mut" style="margin-top:14px">AI se někdy splete. Nepište jí hesla, rodná čísla ani čísla karet. <a href="#stat-bezpecnost">Další rady pro bezpečí</a></p></div>
 </div></section>
-<section class="w sec two">
+<section class="w sec"><h2>Doporučujeme: český obsah o AI</h2><p class="lead">Náš výběr, seřazený podle abecedy. Klepnutím otevřete video.</p>${dop()}</section>
+<section class="soft"><div class="w sec two">
 <div><h2>Nová videa českých tvůrců</h2><p class="lead" style="margin-bottom:18px">Odkazy vedou přímo k autorům.</p>${vids().slice(0,4).map(vid).join('')}
-<p style="margin-top:12px"><a class="btn g" href="#tvurci">Všechna videa</a></p></div>
-${akcie()}</section>
+<p style="margin-top:12px"><a class="btn g" href="#tvurci">Všichni tvůrci a videa</a></p></div>
+${TAB?`<div><h2>Nejsledovanější</h2><p class="lead">Odběratelé na YouTube.</p>${zeb(TAB.r.slice(0,5))}<p style="margin-top:18px"><a class="btn g" href="#zebricek">Celý žebříček</a></p></div>`:''}</div></section>
+${akcie()}
 <section class="soft"><div class="w sec two" style="align-items:center">
 <div><h2>AI doma: AI Box</h2><p class="lead">Hlasový asistent schovaný za sklem v kuchyni, skříni nebo obývací stěně. Prototyp už mluví, výrobu připravujeme na rok 2027.</p><p style="margin-top:20px"><a class="btn g" href="#ai-box">Jak AI Box funguje</a></p></div>
 <img class="photo" src="https://static.wixstatic.com/media/51e714_b8be083f005e4f269596b4e4632a3f76~mv2.jpg" alt="Kuchyň s AI Boxem za černým kouřovým sklem"></div></section>`;
@@ -205,29 +262,74 @@ ${[1,2,3].map(l=>{const L=U.filter(c=>c.lv===l).sort((a,b)=>a.up.cena-b.up.cena)
 <div class="warn"><h3>Druhá možnost: rekvalifikace</h3><p style="margin-top:8px">U rekvalifikace může úřad zaplatit celý kurz, nejvýš 50 000 Kč za tři roky. Bývá delší a končí zkouškou.</p><p style="margin-top:12px"><a href="https://up.gov.cz/vyhledani-rekvalifikacniho-kurzu?typKurzu=1.3" ${X}>Najít rekvalifikaci</a></p></div>
 <p class="sm mut" style="margin-top:18px">Podle pravidel ministerstva práce. Úplné a platné znění je na <a href="https://mpsv.gov.cz/jsem-v-kurzu" ${X}>mpsv.gov.cz/jsem-v-kurzu</a>.</p></div></div></section>`};
 
-const tv=()=>`<section class="w sec"><h1 style="font-size:clamp(32px,4.4vw,48px)">Videa a podcasty o AI</h1><p class="lead">V češtině a slovenštině. Odkazy vedou přímo k autorům.</p>${SOUHLAS.length?`<div class="grid">${T.filter(t=>ok(t.id)).map(tvc).join('')}</div>`:''}</section>
-<section class="soft"><div class="w sec"><h2 style="margin-bottom:18px">Od nejnovějších</h2>${vids().map(vid).join('')}</div></section>
-<section class="w sec"><h2>Další v síti</h2><div class="list">${NET.map(([n,s,u])=>`<div><b>${u?`<a href="${e(u)}" ${X}>${e(n)}</a>`:e(n)}</b><span>${e(s)}</span></div>`).join('')}</div></section>`;
+const tv=()=>{const P=T.filter(t=>ok(t.id)),V=vids();return `<section class="w sec"><h1 style="font-size:clamp(32px,4.4vw,48px)">Tvůrci a videa</h1><p class="lead">Lidé, kteří o AI mluví česky a slovensky. Tohle doporučujeme na začátek, seřazeno podle abecedy.</p>${dop()}</section>
+<div class="soft">${zebr()}</div>
+${P.length?`<section class="w sec"><h2>Profily tvůrců</h2><div class="grid">${P.map(tvc).join('')}</div></section>`:''}
+<section class="w sec"><h2 style="margin-bottom:18px">Videa a podcasty od nejnovějších</h2>${V.slice(0,12).map(vid).join('')}${V.length>12?`<details><summary>Ukázat starší videa</summary>${V.slice(12).map(vid).join('')}</details>`:''}</section>
+<section class="soft"><div class="w sec"><h2>Další v síti</h2><div class="list">${NET.map(([n,s,u])=>`<div><b>${u?`<a href="${e(u)}" ${X}>${e(n)}</a>`:e(n)}</b><span>${e(s)}</span></div>`).join('')}</div></div></section>`};
 const prof=t=>{const V=t.videos.slice().sort((a,b)=>b.iso.localeCompare(a.iso)),K=[...(t.links||[]),...(t.courses||[]).map(c=>['Kurz: '+c.n,c.u]),...(t.yt?[['Kanál na YouTube',t.yt]]:[]),...(t.web?[['Web tvůrce',t.web]]:[])];return `<section class="w sec"><p><a href="#tvurci">← Všichni tvůrci</a></p><div class="two" style="margin-top:18px"><div><h1 style="font-size:clamp(32px,4.4vw,48px)">${e(t.name)}</h1><p class="mut" style="margin-top:8px">${e(t.who)}</p><p style="margin-top:18px">${e(t.about)}</p>
 ${V.length?`<h2 style="font-size:28px;margin:34px 0 12px">Videa a díly</h2>${V.map(v=>vid({...v,n:t.name,id:t.id})).join('')}`:''}</div>
 <aside class="panel"><h3>Odkazy</h3><ul class="learn">${K.map(([n,u])=>`<li><a href="${e(u)}" ${X}>${e(n)}</a></li>`).join('')}</ul></aside></div></section>`};
-const box=()=>`<section class="soft" style="border-top:0"><div class="w sec two" style="align-items:center"><div><h1>AI Box: vypnutý není vidět</h1><p class="lead">Je to displej a hlasový asistent za dvířky z černého kouřového skla. Když ho zapnete, prosvítá sklem. Prototyp už mluví, výrobu připravujeme na rok 2027. Chystáme i verzi, kde data zůstanou u vás doma. Do nábytku ho bude zabudovávat Growsign.</p><p style="margin-top:22px"><a class="btn" href="https://enginery.ai">Kdo AI Box vyrábí</a></p></div><img class="photo" src="https://static.wixstatic.com/media/51e714_b8be083f005e4f269596b4e4632a3f76~mv2.jpg" alt="Kuchyň s AI Boxem"></div></section>
-<section class="w sec"><h2>Kam se hodí</h2><div class="grid">${[['Kuchyně','Recepty krok za krokem, časovače a nákupní seznam.','https://static.wixstatic.com/media/51e714_b8be083f005e4f269596b4e4632a3f76~mv2.jpg'],['Vestavěné skříně','Počasí, kalendář rodiny a stav domu v předsíni.','https://static.wixstatic.com/media/51e714_91b59bd693d741d1a593b549f37f15f2~mv2.jpg'],['Obývací stěny','Asistent domácnosti, hudba a světlo hlasem.','https://static.wixstatic.com/media/51e714_5fa2b62ae6a7426a98402ad55862d469~mv2.jpg']].map(([n,s,i])=>`<div class="card"><img class="photo" src="${i}" alt="${n} s AI Boxem"><h3>${n}</h3><p>${s}</p></div>`).join('')}</div></section>`;
+const box=()=>`<section class="soft" style="border-top:0"><div class="w sec two" style="align-items:center"><div><h1>AI Box: vypnutý není vidět</h1><p class="lead">Je to displej a hlasový asistent za dvířky z černého kouřového skla. Když ho zapnete, prosvítá sklem. Prototyp už mluví, výrobu připravujeme na rok 2027. Chystáme i verzi, kde data zůstanou u vás doma. Do nábytku ho bude zabudovávat Growsign.</p><p style="margin-top:22px"><a class="btn" href="https://headless-oyckqyqfolz-growsign-1408.wix-site-host.com">Kdo AI Box vyrábí</a></p></div><img class="photo" src="https://static.wixstatic.com/media/51e714_b8be083f005e4f269596b4e4632a3f76~mv2.jpg" alt="Kuchyň s AI Boxem"></div></section>
+<section class="w sec"><h2>Kam se hodí</h2><div class="grid">${[['Kuchyně','Recepty krok za krokem, časovače a nákupní seznam.','https://static.wixstatic.com/media/51e714_b8be083f005e4f269596b4e4632a3f76~mv2.jpg'],['Vestavěné skříně','Počasí, kalendář rodiny a stav domu v předsíni.','https://static.wixstatic.com/media/51e714_91b59bd693d741d1a593b549f37f15f2~mv2.jpg'],['Obývací stěny','Asistent domácnosti, hudba a světlo hlasem.','https://static.wixstatic.com/media/51e714_5fa2b62ae6a7426a98402ad55862d469~mv2.jpg']].map(([n,s,i])=>`<div class="card"><img class="photo" src="${i}" alt="${n} s AI Boxem"><h3>${n}</h3><p>${s}</p></div>`).join('')}</div></section>
+<section class="soft"><div class="w sec"><h2>Připravujeme vlastní hardware</h2><p class="lead">AI Box dostane vlastní desku s tištěným spojem. Podívejte se, co to je a jak jsme daleko.</p><p style="margin-top:20px"><a class="btn g" href="#vlastni-deska">Vlastní deska pro AI Box</a></p></div></section>`;
+const DESKA=[['ok','Hotovo','Prototyp','AI Box už mluví. Zatím je složený z hotových dílů, které se dají koupit.'],['w8','Připravujeme','Návrh desky','Na jednu desku chceme dát to, co je dnes na několika: zvuk, mikrofony a napájení.'],['w8','Čeká nás','Zkušební kusy','První desky osadíme, oživíme a vyzkoušíme v opravdovém nábytku.'],['w8','Čeká nás','Zkoušky a značka CE','Bez značky CE AI Box prodávat nezačneme.'],['w8','Plán na rok 2027','Výroba','AI Box se začne vyrábět, až desky projdou zkouškami.']];
+const deska=()=>`<section class="soft" style="border-top:0"><div class="w sec"><p><a href="#ai-box">← AI Box</a></p><div class="two" style="margin-top:18px;align-items:center"><div><h1 style="font-size:clamp(32px,4.4vw,48px)">Vlastní deska pro AI Box</h1><p class="lead">Připravujeme vlastní hardware. AI Box dostane tištěný spoj, který navrhujeme přímo pro něj.</p></div>
+<svg viewBox="0 0 420 250" role="img" aria-label="Zjednodušená kresba desky s čipem, konektory a spoji" style="width:100%;height:auto"><rect x="6" y="6" width="408" height="238" rx="14" fill="#123F37"/><g fill="none" stroke="#5FB79E" stroke-width="3" stroke-linejoin="round"><path d="M164 96H112L84 68H52M164 116H96L70 142H52M164 136H124L92 184H52M256 96h48l26-34h38M256 116h112M256 136h50l28 44h34M190 80V52l-18-20M210 80V32M230 80V54l22-22M190 170v26l-20 22M210 170v48M230 170v24l24 24"/></g><g fill="#D9B45B"><circle cx="46" cy="68" r="8"/><circle cx="46" cy="142" r="8"/><circle cx="46" cy="184" r="8"/><circle cx="374" cy="62" r="8"/><circle cx="374" cy="116" r="8"/><circle cx="374" cy="180" r="8"/><path d="M160 20h100v12H160zM160 218h104v12H160z"/></g><rect x="164" y="80" width="92" height="90" rx="6" fill="#0C0E10"/><text x="210" y="133" text-anchor="middle" fill="#fff" font-size="24" font-weight="600">AI</text></svg></div></div></section>
+<section class="w sec two"><div><h2>Co je tištěný spoj</h2><p style="margin-top:14px">Je to tenká destička, na které jsou připájené součástky. Místo drátů je spojují měděné cestičky přímo v desce. Najdete ji v každém telefonu, televizi i pračce.</p></div><div><h2>Proč chceme vlastní</h2><ul class="learn"><li>Bude menší a lépe se schová za sklo.</li><li>Méně dílů a kabelů znamená méně míst, kde se něco pokazí.</li><li>Zvuk a mikrofony naladíme přesně pro nábytek.</li><li>Opravíme ji sami, protože víme, co na ní je.</li></ul></div></section>
+<section class="soft"><div class="w sec"><h2>Jak jsme daleko</h2><div class="grid">${DESKA.map(([k,t,n,p])=>`<article class="card"><p class="tag ${k}">${t}</p><h3>${n}</h3><p>${p}</p></article>`).join('')}</div><p class="sm mut" style="margin-top:18px">Podrobnosti a fotky doplníme. Stav k 29. prosinci 2026.</p></div></section>`;
+const zd=(...a)=>`<p class="src">Zdroj: ${a.map(([n,u])=>`<a href="${u}" ${X}>${n}</a>`).join(', ')}</p>`;
+const PRAV=[['Nepište tam nic, co byste neřekli cizímu člověku.','Patří sem hesla, rodná čísla, čísla karet, smlouvy i fotky dětí.'],['Důležité věci si ověřte jinde.','Hlavně zdraví, právo a peníze. AI se může splést a zní při tom jistě.'],['Nevěřte hned naléhavé zprávě ani hlasu v telefonu.','AI umí napodobit hlas i tvář. Zavěste a zavolejte zpátky na číslo, které znáte.'],['Přečtěte si výsledek, než ho použijete.','Chyby opravte. Za to, co odešlete, odpovídáte vy.'],['V práci používejte jen AI, kterou schválil zaměstnavatel.','Firemní faktury a smlouvy do ní jinak nevkládejte.'],['Nedávejte aplikaci přístup, který nepotřebuje.','Třeba k fotkám, kontaktům nebo mikrofonu.'],['Aplikace stahujte jen z App Store nebo Google Play.','S novinkou, o které najednou mluví všichni, chvíli počkejte. Odborníci ji mezitím prověří.'],['Berte AI jako pomocníka.','Rozhodnutí nechte na sobě.']];
+const SKOLA=[['Smí se AI ve škole používat?','Ano. Národní pedagogický institut píše, že je to legální a žádoucí. Škola musí dodržet podmínky každé aplikace a věkové limity.'],['Musí s tím rodiče souhlasit?','Většinou ne, když děti používají školní účty a AI je součástí školního vzdělávacího programu. Škola má ale rodičům říct, že AI používá, a vést seznam nástrojů.'],['Od kolika let může dítě AI používat?','Každá aplikace to má jinak. Limit si ověřte předem, přehled je na <a href="https://aidetem.cz/pravo" target="_blank" rel="noopener">aidetem.cz/pravo</a>.'],['Může AI dávat známky?','Ne. Učiteli může pomoct třeba se slovním hodnocením, o známce ale rozhoduje učitel.'],['Co se do AI ve škole nepíše?','Skutečná jména a údaje o dětech. Institut radí používat vymyšlená jména. Nemají se nahrávat ani fotky učebnic a delší chráněné texty.'],['Má žák přiznat, že mu AI pomohla?','Ano. Práci má označit a krátce napsat, jak AI použil. Za obsah odpovídá ten, kdo ji použil. U školních účtů škola.']];
+const PROJ=[
+['ok','Běží','Czech AI Factory v Ostravě','Centrum, kde firmy, vědci a úřady dostanou výpočetní výkon a pomoc s AI. Odstartovalo 12. května 2026 a stojí skoro miliardu korun. Patří k němu nový superpočítač KarolAIna. Podle plánu z podzimu 2025 měl běžet na přelomu let 2026 a 2027.',['IT4Innovations','https://www.it4i.cz/o-it4i/infoservis/tiskove-zpravy/czech-ai-factory-startuje-cesko-nabizi-vlastni-ai-sluzby-a-superpocitacove-kapacity'],['Vědavýzkum.cz','https://vedavyzkum.cz/inovace-a-transfer/inovace-a-transfer/cesko-ziskalo-svou-tovarnu-na-umelou-inteligenci-a-s-ni-i-novy-ai-superpocitac']],
+['w8','Žádosti do 30. prosince 2026, 14:00','Poradím se s AI: peníze pro školy','Ministerstvo školství rozděluje 300 milionů korun z evropských fondů. Mateřské, základní a střední školy a konzervatoře za ně dostanou odbornou pomoc a sepíšou si vlastní pravidla pro AI. V jednom projektu musí být aspoň pět škol.',['OP JAK','https://opjak.cz/aktuality/op-jak-podpori-skoly-pri-bezpecnem-vyuzivani-umele-inteligence/']],
+['ok','Běží','Národní strategie umělé inteligence 2030','Hlavní plán státu z roku 2024. Má sedm oblastí, mezi nimi výzkum, vzdělávání, bezpečnost, firmy a úřady. Každý rok k němu vzniká akční plán. Návrh na rok 2026 počítal se záměry ministerstev za 14,5 miliardy korun.',['MPO, strategie','https://mpo.gov.cz/cz/podnikani/digitalni-ekonomika/umela-inteligence/'],['MPO, akční plán','https://mpo.gov.cz/cz/rozcestnik/pro-media/tiskove-zpravy/vybor-pro-umelou-inteligenci-projednal-rozvoj-ai-v-ceske-republice--289260/']],
+['w8','Čeká na výsledek','AI Gigafactory','Obří evropské výpočetní centrum, o které se Česko uchází. Vláda projekt podpořila v roce 2026. Postavit by ho měly soukromé firmy a stát by si kupoval výkon asi za 500 milionů korun ročně. Výsledek evropské soutěže se čekal koncem roku 2026.',['Vědavýzkum.cz','https://vedavyzkum.cz/politika/politika/vlada-podporila-zapojeni-ceska-do-evropske-souteze-o-ai-gigafactory'],['rozhovor se zmocněncem','https://vedavyzkum.cz/rozhovory-a-osobnosti/rozhovory/lukas-kacena-ai-gigafactory-nebude-stat-jako-kul-v-plote-budujeme-stredoevropsky-ekosystem']],
+['w8','Schváleno, vzniká','Rada vlády pro umělou inteligenci','O jejím vzniku rozhodla vláda 9. listopadu 2026. Povede ji premiér a budou v ní i odborníci z výzkumu, škol a firem. Má dohlížet na plnění strategie a připravovat vládě rozhodnutí o AI.',['Právní prostor, ČTK','https://www.pravniprostor.cz/aktuality/ministri-schvalili-vznik-rady-vlady-pro-ai']],
+['w8','Připravuje se','Strategie AI ve vzdělávání','Ministerstvo školství ji probíralo s odborníky v červnu 2026. Zaznělo tam, že nejdůležitější je, aby učitelé uměli AI zapojit tak, že se děti opravdu něco naučí. Hotovou verzi jsme zatím nenašli.',['Edu.cz','https://edu.gov.cz/msmt-diskutovalo-podobu-strategie-ai-ve-vzdelavani-odborny-workshop-prinesl-klicove-podnety-pro-dalsi-smerovani/']]];
+const stat=()=>`
+<section class="soft" style="border-top:0"><div class="w sec">
+<h1 style="font-size:clamp(32px,4.4vw,48px)">Co o AI doporučuje český stát</h1>
+<p class="lead">Rady úřadů jsme přepsali do běžné řeči. U každé je odkaz na zdroj, kde si přečtete celé znění.</p>
+<div class="picks row">${[['bezpecnost','Jak být v bezpečí','Osm pravidel a varování úřadů.'],['skola','AI ve škole','Co smí děti, učitelé a škola.'],['projekty','Státní projekty','Na co jdou peníze a jak jsou daleko.'],['zakon','Co už platí','Evropská pravidla a český zákon.']].map(([a,b,c])=>`<a class="pick" href="#stat-${a}"><span><b>${b}</b><small>${c}</small></span></a>`).join('')}</div>
+<p class="sm mut" style="margin-top:18px">Ověřeno 29. prosince 2026. Tohle není web vlády ani žádného úřadu.</p></div></section>
+<section class="w sec" id="stat-bezpecnost"><h2>Jak být s AI v bezpečí</h2><p class="lead">Radí NÚKIB, státní úřad pro kybernetickou bezpečnost.</p>
+<div class="two" style="margin-top:4px"><div><ol class="steps">${PRAV.map(([a,b])=>`<li><div><b>${a}</b><br>${b}</div></li>`).join('')}</ol>
+<div style="margin-top:22px">${zd(['kurz NÚKIB Dávej kyber','https://osveta.nukib.gov.cz/mod/page/view.php?id=4725'],['NÚKIB o náhle populárních aplikacích','https://nukib.gov.cz/cs/infoservis/doporuceni/2214-nukib-doporucuje-obezretnost-v-pouzivani-nahle-popularnich-aplikaci/'])}</div></div>
+<div style="display:grid;gap:18px;margin-top:24px"><div class="alert"><h3>Varování před DeepSeek</h3><p>NÚKIB v červenci 2025 varoval před aplikacemi a službami čínské firmy DeepSeek. Vadí mu, jak zacházejí s daty. Hrozbu označil jako vysokou.</p>
+<ul class="learn" style="margin-top:0"><li><b>Úřady státní správy</b> je mají od vlády zakázané.</li><li><b>Důležité firmy a instituce</b>, na které míří zákon o kybernetické bezpečnosti, se varováním musí zabývat.</li><li><b>Vy doma</b> je zakázané nemáte. Úřad radí dobře zvážit, jestli je použijete a co do nich napíšete.</li></ul>
+<p class="sm mut">Netýká se to otevřených modelů DeepSeek, které běží jen ve vašem počítači a nespojují se s firmou.</p>
+${zd(['varování NÚKIB (PDF)','https://nukib.gov.cz/download/uredni_deska/VAROVANI-pred-%20nekterymi-produkty-spolecnosti-DeepSeek.pdf'],['ČTK','https://www.ceskenoviny.cz/zpravy/nukib-varuje-pred-produkty-cinske-spolecnosti-deepseek/2696936'])}</div>
+<div class="panel" style="display:grid;gap:10px"><h3>Pro firmy: útoků s AI přibude</h3><p>Napsal to NÚKIB 18. prosince 2026. Útočníci díky AI rychleji najdou slabá místa. Úřad čeká nárůst hrozeb během tří až šesti měsíců a považuje ho za velmi pravděpodobný.</p>
+<ul class="learn" style="margin-top:0"><li>Instalujte opravy programů hned, jak vyjdou.</li><li>Vypněte služby, které nemusí být na internetu.</li><li>Zapněte u přihlášení druhé ověření, třeba kód z mobilu.</li><li>Připravte si, co uděláte v prvních minutách útoku.</li></ul>
+${zd(['zpráva NÚKIB (PDF)','https://nukib.gov.cz/download/publikace/analyzy/Rizika-autonomni-AI-analyza.pdf'])}</div></div></div></section>
+<section class="soft" id="stat-skola"><div class="w sec two"><div><h2>AI ve škole</h2><p class="lead" style="margin-bottom:20px">Odpovídá Národní pedagogický institut, který patří pod ministerstvo školství. Jsou to doporučení z listopadu 2025.</p>
+${SKOLA.map(([a,b],i)=>`<details${i?'':' open'}><summary>${a}</summary><p>${b}</p></details>`).join('')}
+<div style="margin-top:16px">${zd(['AI a právo ve škole (PDF)','https://digitalizace.rvp.cz/files/2025-faq-ai-a-pravo-ve-skole.pdf'])}</div></div>
+<div class="panel"><h3>Kde najdete víc</h3><ul class="learn"><li><a href="https://revize.edu.cz/ke-stazeni#ai" ${X}>Doporučení zvlášť pro žáky, rodiče, učitele a ředitele</a></li><li><a href="https://digitalizace.rvp.cz/napric-predmety/ai" ${X}>Jak AI zapojit do výuky</a></li><li><a href="https://mojeedu.npi.cz/" ${X}>Vzdělávání pro učitele</a></li></ul>
+<h3 style="margin-top:26px">Tři věty pro rodiče</h3><ul class="learn"><li>Zeptejte se školy, jaké nástroje AI děti používají.</li><li>Domluvte se s dítětem, že do AI nepíše své jméno, adresu ani heslo a neposílá fotky.</li><li>Ať vám dítě ukáže, co mu AI odpověděla, a zkuste to spolu ověřit.</li></ul><p class="sm mut" style="margin-top:10px">Tyhle tři věty jsou náš souhrn, ne úřední text.</p></div></div></section>
+<section class="w sec" id="stat-projekty"><h2>Státní projekty s AI</h2><p class="lead">Co stát dělá nebo chystá a jak je to daleko.</p>
+<div class="grid">${PROJ.map(([k,t,n,p,...z])=>`<article class="card"><p class="tag ${k}">${t}</p><h3>${n}</h3><p>${p}</p>${zd(...z)}</article>`).join('')}</div></section>
+<section class="soft" id="stat-zakon"><div class="w sec"><h2>Co už platí a co ještě ne</h2><div class="grid">
+<div class="card"><p class="tag ok">Platí</p><h3>Evropský zákon o AI</h3><p>Říká se mu AI Act a v Česku platí přímo. Některé způsoby použití AI úplně zakazuje. Od 2. srpna 2026 k němu patří i pravidla o tom, kdy se musí přiznat, že jde o AI.</p>${zd(['ISVS.cz','https://www.isvs.cz/ai-se-musi-priznat-co-cl-50-ai-actu-znamena-pro-urady-a-proc-si-hlidat-2-prosinec/'])}</div>
+<div class="card"><p class="tag ok">Platí od prosince 2026</p><h3>Zákaz falešných intimních snímků</h3><p>Zakázaná je AI, která bez souhlasu vyrábí intimní snímky skutečných lidí.</p>${zd(['Applemagazín, cituje ČTÚ','https://applemagazin.eu/2026/12/06/ai-act-zakaz-nudify-oznaceni-ai-obsahu/'])}</div>
+<div class="card"><p class="tag w8">Ještě neplatí</p><h3>Český zákon o AI</h3><p>Vláda návrh schválila 9. listopadu 2026. Začátkem prosince ho Sněmovna ještě neměla. Určí, kdo bude na AI dohlížet. Hlavní má být Český telekomunikační úřad.</p>${zd(['Česká justice','https://www.ceska-justice.cz/2026/11/cesky-zakon-ai-pravo-digitalizace/'])}</div></div></div></section>`;
 function show(){
  const h=(location.hash||'#domu').slice(1),t=T.find(x=>x.id===h&&ok(x.id)),m=/^kurzy-([123])$/.exec(h);
- document.getElementById('app').innerHTML=t?prof(t):m?lev(+m[1]):h==='kurzy'||h==='nejlepsi'?kurzy():h==='urad-prace'?urad():h==='tvurci'?tv():h==='ai-box'?box():home();
- const k=t?'tvurci':h.startsWith('kurzy')||h==='nejlepsi'?'kurzy':h;
+ document.getElementById('app').innerHTML=t?prof(t):m?lev(+m[1]):h==='kurzy'||h==='nejlepsi'?kurzy():h==='urad-prace'?urad():h==='tvurci'||h==='zebricek'?tv():h==='ai-box'?box():h==='vlastni-deska'?deska():h.startsWith('stat')?stat():home();
+ const k=t||h==='zebricek'?'tvurci':h.startsWith('kurzy')||h==='nejlepsi'?'kurzy':h.startsWith('stat')?'stat':h==='vlastni-deska'?'ai-box':h;
  document.querySelectorAll('#nav a').forEach(a=>{const on=a.getAttribute('href')==='#'+k;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
  const ce=document.getElementById('cena');
  if(ce){const cb=document.getElementById('cela'),f=()=>{const c=Math.max(0,+ce.value||0),d=dopl(c,cb.checked);document.getElementById('out').textContent=kc(d);document.getElementById('out2').textContent=`Úřad práce může zaplatit ${kc(c-d)}.`};ce.oninput=cb.onchange=f;f()}
- scrollTo(0,0);
+ grafMys();
+ const cil=(h.startsWith('stat-')||h==='zebricek')&&document.getElementById(h);
+ cil?cil.scrollIntoView():scrollTo(0,0);
 }
 addEventListener('hashchange',show);
-// Data se aktualizují automaticky na Wixu; když nejsou dostupná, použije se kopie uložená tady.
-const ZDROJ='https://headless-cnbdapiairr-growsign-1408.wix-site-host.com/';
-const js=u=>fetch(u,{cache:'no-store',signal:AbortSignal.timeout(5000)}).then(r=>{if(!r.ok)throw 0;return r.json()});
-const get=f=>js(ZDROJ+f).catch(()=>js(f));
-Promise.all([get('data.json'),get('akcie.json').catch(()=>null)]).then(([d,ak])=>{AK=ak;T=d.T;C=d.C;NET=d.NET;OV=d.upOvereno||d.updated||'';if(d.updated)document.querySelector('.upd').textContent='Aktualizováno '+dt(d.updated)+'. ';show()}).catch(()=>{document.getElementById('app').innerHTML='<p class="w sec">Data se nepodařilo načíst. Zkuste stránku obnovit.</p>'});
+let uzko=innerWidth<700;addEventListener('resize',()=>{if((innerWidth<700)!==uzko&&T.length){uzko=!uzko;show()}});
+const get=f=>fetch(f,{cache:'no-store'}).then(r=>r.json());
+Promise.all([get('data.json'),get('akcie.json').catch(()=>null),get('akcie-historie.json').catch(()=>null)]).then(([d,ak,ah])=>{AK=ak;AH=ah;DOP=d.DOP||[];TAB=d.TAB||null;T=d.T;C=d.C;NET=d.NET;OV=d.upOvereno||d.updated||'';if(d.updated)document.querySelector('.upd').textContent='Aktualizováno '+dt(d.updated)+'. ';show()}).catch(()=>{document.getElementById('app').innerHTML='<p class="w sec">Data se nepodařilo načíst. Zkuste stránku obnovit.</p>'});
 }
 </script>
 </body>

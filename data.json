@@ -1,1 +1,791 @@
-{"T":[{"id":"czech-cyber-tv","name":"CZECH CYBER TV","videos":[{"d":"přidáno 20. 12. 2026","iso":"2026-12-20","t":"Proč dřív nebo později hacknou každou firmu?","u":"https://youtu.be/Rf5xN89Sprs"}]},{"id":"ai-ta-krajta","name":"AI ta Krajta","videos":[{"d":"19. 12. 2026","iso":"2026-12-19","t":"Google Neon, aféra Cohere a psaní kódu bez závislostí","u":"https://podcastrepublic.net/podcast/1813389353"},{"d":"13. 7. 2026","iso":"2026-07-13","t":"AI ta Krajta #58: PixelRAG, AI kyberútoky a budoucnost agentů","u":"https://podcastrepublic.net/podcast/1813389353"}]},{"id":"fantastic-future","name":"Fantastic Future","videos":[{"d":"12. 12. 2026","iso":"2026-12-12","t":"AI našla slabiny v šifrování internetu 🚨 Claude brzdí AI výzkum a Neuralink ovládá robotickou ruku","u":"https://www.podcastrepublic.net/podcast/1791389943"}]},{"id":"ai-v-kostce","name":"AI v kostce","videos":[{"d":"22. 12. 2026","iso":"2026-12-22","t":"92. AI v roce 2026: Co fungovalo, co selhalo a co přijde dál?","u":"https://podcastrepublic.net/podcast/1773746723"},{"d":"15. 12. 2026","iso":"2026-12-15","t":"91. Rozhovor: Jaroslav Rychna – AI mění programování. Jak to řeší Česká spořitelna?","u":"https://podcastrepublic.net/podcast/1773746723"}]}],"C":[{"n":"Elements of AI česky","by":"prg.ai, ČVUT a Univerzita Karlova","lv":1,"f":"Online, vlastním tempem","p":"Zdarma","s":"Úvod do toho, co AI je a jak funguje, bez programování.","u":"https://www.elementsofai.cz/","r":{"v":4.8,"n":837,"src":"Class Central","u":"https://www.classcentral.com/course/independent-elements-of-ai-12469"},"zdarma":1},{"n":"AI systematicky","by":"Rozmluv se, Klatovy","lv":1,"f":"5 lekcí naživo od 6. 1. 2027","p":"4 900 Kč","s":"Pět dopoledních lekcí krok za krokem, pro úplné začátečníky.","u":"https://tally.so/r/YjRDZv"},{"n":"ChatGPT Naplno","by":"Zaujalo ma AI","lv":2,"f":"Záznam workshopu, díváte se kdykoli","p":"59 €","s":"Záznam živého workshopu ve slovenštině: nastavíte si ChatGPT na vlastní práci. Potřebujete placený ChatGPT Plus.","u":"https://zaujaloma.ai/workshop/chatgpt/","pid":"zaujalo-ma"},{"n":"Machine Learning College","by":"Jiří Materna","lv":3,"f":"Kurzy strojového učení","p":"Cena podle termínu","s":"Hlubší vzdělání ve strojovém učení pro ty, kdo chtějí stavět modely.","u":"https://prg.ai/en/jiri-materna-en/"},{"n":"Umělá inteligence na maximum","by":"Seduo.cz","lv":1,"f":"Online video kurz, 18 lekcí, 1,5 h","p":"1 590 Kč","s":"Krátký praktický kurz: jak si s AI ulehčit běžnou práci. Pro začátečníky.","u":"https://www.seduo.cz/umela-inteligence-na-maximum","r":{"pct":93,"n":1802,"src":"Seduo.cz","u":"https://www.seduo.cz/umela-inteligence-na-maximum"}},{"n":"Mistrovství v AI s ChatGPT","by":"Digitáři","lv":2,"f":"Jeden den, online 4. 2. 2027 nebo Praha a Brno","p":"5 929 Kč online, 7 139 Kč na místě","s":"Praktický den pro lidi, kteří už ChatGPT používají a chtějí s ním dělat skutečnou práci.","u":"https://digitari.cz/kurzy/mistrovstvi-ai-s-chatgpt","r":{"v":4.94,"n":1097,"src":"web pořadatele, všechny jeho kurzy","u":"https://digitari.cz/kurzy/mistrovstvi-ai-s-chatgpt","own":true}},{"n":"Kurzy a workshopy AI","by":"naucime.ai","lv":1,"f":"Online i prezenčně po celé ČR","p":"Cena podle termínu","s":"Workshopy pro začátečníky, firmy a živnostníky, naživo online nebo na místě. Důraz na využití přímo v práci.","u":"https://naucime.ai/kurzy","r":{"v":4.9,"n":768,"src":"web pořadatele","u":"https://naucime.ai/","own":true}},{"n":"AI Specialista","by":"Uniskola","lv":2,"f":"80 hodin, večer online","p":"29 990 Kč","s":"Delší rekvalifikační kurz pro ty, kdo dobře ovládají Office. Pořadatel půjčí notebook i s Copilotem.","u":"https://www.uniskola.eu/it-kurz-specialista-ai/","r":{"v":5,"n":28,"src":"Facebook (přes Trustindex)","u":"https://www.uniskola.eu/it-kurz-specialista-ai/"},"up":{"typ":"rekv","cena":29990,"pozn":"Na webu pořadatele stojí, že proplácení nových rekvalifikací může být pozastavené. Nejdřív se zeptejte na úřadu práce."}},{"n":"Hugging Face: AI Agents Course","by":"Hugging Face","lv":3,"f":"Online, vlastním tempem, anglicky","p":"Zdarma","zdarma":1,"s":"Naučíte se stavět vlastní AI agenty. Na konci je certifikát zdarma. Potřebujete základy Pythonu a angličtinu.","u":"https://huggingface.co/learn/agents-course"},{"n":"Zpět do práce: AI, Excel a cloud","by":"Zpět do práce","lv":1,"f":"50 hodin online, dopoledne","p":"19 900 Kč","s":"Hlavně pro návrat po rodičovské, přihlásit se ale může každý. Stačí běžně používat počítač.","u":"https://www.zpetdoprace.cz/","up":{"typ":"digi","cena":19900}},{"n":"Kurz AI: ChatGPT a Claude","by":"PrimaKurzy","lv":1,"f":"50 hodin, 7 dní, Praha nebo online","p":"19 500 Kč","s":"Pro začátečníky, stačí základní práce s počítačem. Termín zatím není vypsaný, nechte si poslat upozornění.","u":"https://www.primakurzy.cz/kurz-ai","up":{"typ":"digi","cena":19500}},{"n":"Praktická AI","by":"pecka.ai","lv":1,"f":"50 hodin, na místě nebo napůl online","p":"29 900 Kč","s":"ChatGPT, Copilot, Gemini a Claude na běžných úkolech z práce i z úřadů. Zkušenost s AI nepotřebujete.","u":"https://pecka.ai/jsem-v-kurzu","up":{"typ":"digi","cena":29900}},{"n":"Praktické využití umělé inteligence","by":"Nauč se AI","lv":2,"f":"53 hodin online, začátek 2. nebo 4. 2. 2027","p":"20 990 Kč","s":"Pro zaměstnance i lidi, kteří hledají práci. Počítá s tím, že jste AI už zkoušeli.","u":"https://www.naucse.eu/","up":{"typ":"digi","cena":20990}},{"n":"AI agenti a pokročilá automatizace","by":"YourGrow","lv":3,"f":"50 hodin živě online, začátek 21. 2. 2027","p":"34 350 Kč","s":"Postavíte si AI agenta, který za vás dělá opakovanou práci. Pro ty, kdo už základní kurz mají za sebou.","u":"https://www.yourgrow.cz/kurzy-ai-agenti/","up":{"typ":"digi","cena":34350}}],"NET":[["prg.ai","pražská AI komunita a meetupy","https://prg.ai"],["Elements of AI česky","bezplatný kurz základů AI","https://www.elementsofai.cz/"],["Základka.ai","učí učitele základních škol pracovat s AI",""],["CIIRC ČVUT","výzkum AI a robotiky","https://ciirc.cvut.cz"],["AI Center ČVUT","Michal Pěchouček a tým","https://aic.fel.cvut.cz"],["Machine Learning College","Jiří Materna","https://prg.ai/en/jiri-materna-en/"],["Petr Mára","popularizace technologií",""],["Patrick Zandl","píše o AI na Marigold.cz","https://marigold.cz"],["Keboola","Jiří Maňas, AI agenti ve firmách",""],["ZČU AI web","podcast a osvěta Západočeské univerzity","https://aiweb.zcu.cz"],["Petr Slavík","newsletter 5 tipů od Petra o AI nástrojích","https://5tipuodpetra.substack.com/"]],"updated":"2026-12-28","pravidla":"Kurzy: od každého tvůrce nebo pořadatele jen jeden. Videa: od každého tvůrce nejvýš jedno za den. Výběr dne střídá tvůrce.","upOvereno":"2026-12-23"}
+{
+ "T": [
+  {
+   "id": "jirka-hernik",
+   "name": "Jirka Herník",
+   "videos": [
+    {
+     "d": "28. 12. 2026",
+     "iso": "2026-12-28",
+     "t": "AI viděla 90 hodin našeho pořadu. Tohle o nás zjistila",
+     "u": "https://www.youtube.com/watch?v=Cg56CVOafIs"
+    }
+   ]
+  },
+  {
+   "id": "czech-cyber-tv",
+   "name": "CZECH CYBER TV",
+   "videos": [
+    {
+     "d": "28. 12. 2026",
+     "iso": "2026-12-28",
+     "t": "Rok, který změnil kyberbezpečnost | CCTV NEWS 2026",
+     "u": "https://www.youtube.com/watch?v=zfLAucPnXkc"
+    },
+    {
+     "d": "přidáno 20. 12. 2026",
+     "iso": "2026-12-20",
+     "t": "Proč dřív nebo později hacknou každou firmu?",
+     "u": "https://youtu.be/Rf5xN89Sprs"
+    }
+   ]
+  },
+  {
+   "id": "ai-ta-krajta",
+   "name": "AI ta Krajta",
+   "videos": [
+    {
+     "d": "23. 12. 2026",
+     "iso": "2026-12-23",
+     "t": "Jak pálit miliardy tokenů a proč se z vývoje stává Software Factory",
+     "u": "https://www.youtube.com/watch?v=4mcQKOedRqM"
+    },
+    {
+     "d": "19. 12. 2026",
+     "iso": "2026-12-19",
+     "t": "Google Neon, aféra Cohere a psaní kódu bez závislostí",
+     "u": "https://podcastrepublic.net/podcast/1813389353"
+    },
+    {
+     "d": "13. 7. 2026",
+     "iso": "2026-07-13",
+     "t": "AI ta Krajta #58: PixelRAG, AI kyberútoky a budoucnost agentů",
+     "u": "https://podcastrepublic.net/podcast/1813389353"
+    }
+   ]
+  },
+  {
+   "id": "fantastic-future",
+   "name": "Fantastic Future",
+   "videos": [
+    {
+     "d": "26. 12. 2026",
+     "iso": "2026-12-26",
+     "t": "AI opouští obrazovky a vstupuje do reálného světa",
+     "u": "https://www.youtube.com/watch?v=fcOjHswb50U"
+    },
+    {
+     "d": "12. 12. 2026",
+     "iso": "2026-12-12",
+     "t": "AI našla slabiny v šifrování internetu 🚨 Claude brzdí AI výzkum a Neuralink ovládá robotickou ruku",
+     "u": "https://www.podcastrepublic.net/podcast/1791389943"
+    }
+   ]
+  },
+  {
+   "id": "filip-drimalka",
+   "name": "Filip Dřímalka",
+   "videos": [
+    {
+     "d": "29. 10. 2026",
+     "iso": "2026-10-29",
+     "t": "Tři roky s Budoucností nepráce a AI",
+     "u": "https://www.youtube.com/watch?v=l3qIH6dFxR0"
+    }
+   ]
+  },
+  {
+   "id": "marek-bartos",
+   "name": "Marek Bartoš",
+   "videos": [
+    {
+     "d": "25. 12. 2026",
+     "iso": "2026-12-25",
+     "t": "9 věcí, které prý umí GPT-6.3 Astra. Poznáte, co je fikce?",
+     "u": "https://www.youtube.com/watch?v=eqHS0m3zdDU"
+    }
+   ]
+  },
+  {
+   "id": "ai-v-kostce",
+   "name": "AI v kostce",
+   "videos": [
+    {
+     "d": "22. 12. 2026",
+     "iso": "2026-12-22",
+     "t": "92. AI v roce 2026: Co fungovalo, co selhalo a co přijde dál?",
+     "u": "https://www.youtube.com/watch?v=CWJqd8A-EW0"
+    },
+    {
+     "d": "15. 12. 2026",
+     "iso": "2026-12-15",
+     "t": "91. Rozhovor: Jaroslav Rychna – AI mění programování. Jak to řeší Česká spořitelna?",
+     "u": "https://podcastrepublic.net/podcast/1773746723"
+    }
+   ]
+  },
+  {
+   "id": "zaujalo-ma",
+   "name": "Zaujalo ma AI",
+   "videos": [
+    {
+     "d": "22. 12. 2026",
+     "iso": "2026-12-22",
+     "t": "Claude Opus 5.6 - Ešte lepšia AI od Anthropic! 🔥",
+     "u": "https://www.youtube.com/watch?v=Nm_iX01wJW0"
+    }
+   ]
+  },
+  {
+   "id": "asociace-ai",
+   "name": "Česká asociace umělé inteligence",
+   "videos": [
+    {
+     "d": "28. 12. 2026",
+     "iso": "2026-12-28",
+     "t": "Job Fit pro role, které ještě neexistují: Koho rozvíjet, přesunout a koho nově nabrat?",
+     "u": "https://www.youtube.com/watch?v=p5Ag9U-GEWY"
+    },
+    {
+     "d": "21. 12. 2026",
+     "iso": "2026-12-21",
+     "t": "Redesign práce pro AI: Jak odhalit úzká hrdla, která mohou zastavit celou transformaci?",
+     "u": "https://www.youtube.com/watch?v=FYLZzAdfNAU"
+    }
+   ]
+  },
+  {
+   "id": "futurecast",
+   "name": "FutureCast: technologie zítřka",
+   "videos": [
+    {
+     "d": "17. 12. 2026",
+     "iso": "2026-12-17",
+     "t": "Technologický BOD ZLOMU je blízko! Co se v roce 2027 opravdu stane? 😳",
+     "u": "https://www.youtube.com/watch?v=m3kta2Jpv7U"
+    }
+   ]
+  },
+  {
+   "id": "ai-univerzita",
+   "name": "AI Univerzita",
+   "videos": [
+    {
+     "d": "23. 12. 2026",
+     "iso": "2026-12-23",
+     "t": "AI jako rádce, ne pracant: násobí jen to, co umíš (Ctirad Sára)",
+     "u": "https://www.youtube.com/watch?v=rUaTVyJxq_Q"
+    }
+   ]
+  },
+  {
+   "id": "ai-s-rozumem",
+   "name": "AI s rozumem",
+   "videos": [
+    {
+     "d": "28. 12. 2026",
+     "iso": "2026-12-28",
+     "t": "Kam mizí vaše tokeny? Podívejte se do hlavy agentům v Claude Code a Codexu",
+     "u": "https://www.youtube.com/watch?v=DtpMIBw393s"
+    }
+   ]
+  },
+  {
+   "id": "chytra-a-umela",
+   "name": "Chytrá a umělá",
+   "videos": [
+    {
+     "d": "22. 12. 2026",
+     "iso": "2026-12-22",
+     "t": "Nechali byste si udělat facelift od robota?",
+     "u": "https://www.youtube.com/watch?v=j13ApWheyFs"
+    }
+   ]
+  },
+  {
+   "id": "tomas-ai",
+   "name": "Tomáš AI",
+   "videos": [
+    {
+     "d": "27. 12. 2026",
+     "iso": "2026-12-27",
+     "t": "Proč vám ChatGPT radí totéž co ostatním",
+     "u": "https://www.youtube.com/watch?v=lxFPSYKfoUQ"
+    }
+   ]
+  },
+  {
+   "id": "petr-mara",
+   "name": "Petr Mára",
+   "videos": [
+    {
+     "d": "19. 12. 2026",
+     "iso": "2026-12-19",
+     "t": "3 nepříjemné věci, které si o nás myslí AI. Má PRAVDU??",
+     "u": "https://www.youtube.com/watch?v=O4sSyvpKvAo"
+    }
+   ]
+  },
+  {
+   "id": "martyx",
+   "name": "MARTYX",
+   "videos": [
+    {
+     "d": "24. 12. 2026",
+     "iso": "2026-12-24",
+     "t": "Vianočný špeciál: AI zaujímavosti roka 2026",
+     "u": "https://www.youtube.com/watch?v=OIhNobi00sQ"
+    }
+   ]
+  },
+  {
+   "id": "naucime-ai",
+   "name": "Naučíme AI",
+   "videos": [
+    {
+     "d": "28. 12. 2026",
+     "iso": "2026-12-28",
+     "t": "To nejlepší z 24 dílů za 25 minut | Naučíme AI 2026",
+     "u": "https://www.youtube.com/watch?v=mLG_cDiEH6A"
+    }
+   ]
+  },
+  {
+   "id": "ai-detem",
+   "name": "AI dětem",
+   "videos": [
+    {
+     "d": "19. 12. 2026",
+     "iso": "2026-12-19",
+     "t": "AI dětem podcast: Tiny AI ve výuce",
+     "u": "https://www.youtube.com/watch?v=Xl8nPmRXA4s"
+    }
+   ]
+  }
+ ],
+ "C": [
+  {
+   "n": "Elements of AI česky",
+   "by": "prg.ai, ČVUT a Univerzita Karlova",
+   "lv": 1,
+   "f": "Online, vlastním tempem",
+   "p": "Zdarma",
+   "s": "Úvod do toho, co AI je a jak funguje, bez programování.",
+   "u": "https://www.elementsofai.cz/",
+   "r": {
+    "v": 4.8,
+    "n": 837,
+    "src": "Class Central",
+    "u": "https://www.classcentral.com/course/independent-elements-of-ai-12469"
+   },
+   "zdarma": 1
+  },
+  {
+   "n": "AI systematicky",
+   "by": "Rozmluv se, Klatovy",
+   "lv": 1,
+   "f": "5 lekcí naživo od 6. 1. 2027",
+   "p": "4 900 Kč",
+   "s": "Pět dopoledních lekcí krok za krokem, pro úplné začátečníky.",
+   "u": "https://tally.so/r/YjRDZv"
+  },
+  {
+   "n": "ChatGPT Naplno",
+   "by": "Zaujalo ma AI",
+   "lv": 2,
+   "f": "Záznam workshopu, díváte se kdykoli",
+   "p": "59 €",
+   "s": "Záznam živého workshopu ve slovenštině: nastavíte si ChatGPT na vlastní práci. Potřebujete placený ChatGPT Plus.",
+   "u": "https://zaujaloma.ai/workshop/chatgpt/",
+   "pid": "zaujalo-ma"
+  },
+  {
+   "n": "Machine Learning College",
+   "by": "Jiří Materna",
+   "lv": 3,
+   "f": "Kurzy strojového učení",
+   "p": "Cena podle termínu",
+   "s": "Hlubší vzdělání ve strojovém učení pro ty, kdo chtějí stavět modely.",
+   "u": "https://prg.ai/en/jiri-materna-en/"
+  },
+  {
+   "n": "Umělá inteligence na maximum",
+   "by": "Seduo.cz",
+   "lv": 1,
+   "f": "Online video kurz, 18 lekcí, 1,5 h",
+   "p": "1 590 Kč",
+   "s": "Krátký praktický kurz: jak si s AI ulehčit běžnou práci. Pro začátečníky.",
+   "u": "https://www.seduo.cz/umela-inteligence-na-maximum",
+   "r": {
+    "pct": 93,
+    "n": 1802,
+    "src": "Seduo.cz",
+    "u": "https://www.seduo.cz/umela-inteligence-na-maximum"
+   }
+  },
+  {
+   "n": "Mistrovství v AI s ChatGPT",
+   "by": "Digitáři",
+   "lv": 2,
+   "f": "Jeden den, online 4. 2. 2027 nebo Praha a Brno",
+   "p": "5 929 Kč online, 7 139 Kč na místě",
+   "s": "Praktický den pro lidi, kteří už ChatGPT používají a chtějí s ním dělat skutečnou práci.",
+   "u": "https://digitari.cz/kurzy/mistrovstvi-ai-s-chatgpt",
+   "r": {
+    "v": 4.94,
+    "n": 1097,
+    "src": "web pořadatele, všechny jeho kurzy",
+    "u": "https://digitari.cz/kurzy/mistrovstvi-ai-s-chatgpt",
+    "own": true
+   }
+  },
+  {
+   "n": "Kurzy a workshopy AI",
+   "by": "naucime.ai",
+   "lv": 1,
+   "f": "Online i prezenčně po celé ČR",
+   "p": "Cena podle termínu",
+   "s": "Workshopy pro začátečníky, firmy a živnostníky, naživo online nebo na místě. Důraz na využití přímo v práci.",
+   "u": "https://naucime.ai/kurzy",
+   "r": {
+    "v": 4.9,
+    "n": 768,
+    "src": "web pořadatele",
+    "u": "https://naucime.ai/",
+    "own": true
+   }
+  },
+  {
+   "n": "AI Specialista",
+   "by": "Uniskola",
+   "lv": 2,
+   "f": "80 hodin, večer online",
+   "p": "29 990 Kč",
+   "s": "Delší rekvalifikační kurz pro ty, kdo dobře ovládají Office. Pořadatel půjčí notebook i s Copilotem.",
+   "u": "https://www.uniskola.eu/it-kurz-specialista-ai/",
+   "r": {
+    "v": 5.0,
+    "n": 28,
+    "src": "Facebook (přes Trustindex)",
+    "u": "https://www.uniskola.eu/it-kurz-specialista-ai/"
+   },
+   "up": {
+    "typ": "rekv",
+    "cena": 29990,
+    "pozn": "Na webu pořadatele stojí, že proplácení nových rekvalifikací může být pozastavené. Nejdřív se zeptejte na úřadu práce."
+   }
+  },
+  {
+   "n": "Hugging Face: AI Agents Course",
+   "by": "Hugging Face",
+   "lv": 3,
+   "f": "Online, vlastním tempem, anglicky",
+   "p": "Zdarma",
+   "zdarma": 1,
+   "s": "Naučíte se stavět vlastní AI agenty. Na konci je certifikát zdarma. Potřebujete základy Pythonu a angličtinu.",
+   "u": "https://huggingface.co/learn/agents-course"
+  },
+  {
+   "n": "Zpět do práce: AI, Excel a cloud",
+   "by": "Zpět do práce",
+   "lv": 1,
+   "f": "50 hodin online, dopoledne",
+   "p": "19 900 Kč",
+   "s": "Hlavně pro návrat po rodičovské, přihlásit se ale může každý. Stačí běžně používat počítač.",
+   "u": "https://www.zpetdoprace.cz/",
+   "up": {
+    "typ": "digi",
+    "cena": 19900
+   }
+  },
+  {
+   "n": "Kurz AI: ChatGPT a Claude",
+   "by": "PrimaKurzy",
+   "lv": 1,
+   "f": "50 hodin, 7 dní, Praha nebo online",
+   "p": "19 500 Kč",
+   "s": "Pro začátečníky, stačí základní práce s počítačem. Termín zatím není vypsaný, nechte si poslat upozornění.",
+   "u": "https://www.primakurzy.cz/kurz-ai",
+   "up": {
+    "typ": "digi",
+    "cena": 19500
+   }
+  },
+  {
+   "n": "Praktická AI",
+   "by": "pecka.ai",
+   "lv": 1,
+   "f": "50 hodin, na místě nebo napůl online",
+   "p": "29 900 Kč",
+   "s": "ChatGPT, Copilot, Gemini a Claude na běžných úkolech z práce i z úřadů. Zkušenost s AI nepotřebujete.",
+   "u": "https://pecka.ai/jsem-v-kurzu",
+   "up": {
+    "typ": "digi",
+    "cena": 29900
+   }
+  },
+  {
+   "n": "Praktické využití umělé inteligence",
+   "by": "Nauč se AI",
+   "lv": 2,
+   "f": "53 hodin online, začátek 2. nebo 4. 2. 2027",
+   "p": "20 990 Kč",
+   "s": "Pro zaměstnance i lidi, kteří hledají práci. Počítá s tím, že jste AI už zkoušeli.",
+   "u": "https://www.naucse.eu/",
+   "up": {
+    "typ": "digi",
+    "cena": 20990
+   }
+  },
+  {
+   "n": "AI agenti a pokročilá automatizace",
+   "by": "YourGrow",
+   "lv": 3,
+   "f": "50 hodin živě online, začátek 21. 2. 2027",
+   "p": "34 350 Kč",
+   "s": "Postavíte si AI agenta, který za vás dělá opakovanou práci. Pro ty, kdo už základní kurz mají za sebou.",
+   "u": "https://www.yourgrow.cz/kurzy-ai-agenti/",
+   "up": {
+    "typ": "digi",
+    "cena": 34350
+   }
+  },
+  {
+   "n": "AI Skilling: AI při studiu",
+   "by": "Univerzita Karlova a Microsoft",
+   "lv": 1,
+   "f": "Online, 75 minut, 3 lekce a test",
+   "p": "Zdarma",
+   "zdarma": 1,
+   "s": "Krátký úvod do AI hlavně pro studenty, otevřený je ale všem. Po testu dostanete certifikát.",
+   "u": "https://aiskilling.fsv.cuni.cz/"
+  },
+  {
+   "n": "Prvé kroky s AI",
+   "by": "AI Umelka, Slovensko",
+   "lv": 1,
+   "f": "Online, 6 lekcí, 2 h 20 min, slovensky",
+   "p": "Zdarma",
+   "zdarma": 1,
+   "s": "Úplné začátky ve slovenštině, bez registrace a bez reklam. Navazují další kurzy, i pro seniory a učitele.",
+   "u": "https://www.umelka.sk/"
+  },
+  {
+   "n": "Základy umělé inteligence",
+   "by": "ITnetwork.cz",
+   "lv": 1,
+   "f": "Online, 19 lekcí, vlastním tempem",
+   "p": "3 lekce zdarma, celý kurz 1 000 Kč",
+   "s": "První tři lekce o AI a psaní zadání si projdete zdarma. Celý kurz má testy a certifikát.",
+   "u": "https://www.itnetwork.cz/ai/Zaklady"
+  },
+  {
+   "n": "Úvod do umělé inteligence pro uživatele",
+   "by": "GOPAS",
+   "lv": 1,
+   "f": "1 den s lektorem, česky",
+   "p": "5 687 Kč",
+   "s": "Jeden den s lektorem pro lidi, kteří chtějí AI začít používat.",
+   "u": "https://www.gopas.cz/uvod-do-umele-inteligence-pro-uzivatele_ai_uintro"
+  },
+  {
+   "n": "AI Fluency",
+   "by": "Anthropic Academy",
+   "lv": 2,
+   "f": "Online, asi 3 hodiny, anglicky",
+   "p": "Zdarma",
+   "s": "Jak s AI dobře spolupracovat, přímo od tvůrců Claude. Na konci je test a certifikát. Potřebujete angličtinu.",
+   "u": "https://anthropic.skilljar.com/ai-fluency-framework-foundations"
+  },
+  {
+   "n": "AI agenti a automatizace",
+   "by": "aiskoleni.ai",
+   "lv": 3,
+   "f": "1 den, na místě nebo online",
+   "p": "4 900 Kč bez DPH",
+   "s": "Naučíte se předat opakovanou práci AI agentům v nástrojích n8n a Make.",
+   "u": "https://aiskoleni.ai/kurzy/"
+  }
+ ],
+ "NET": [
+  [
+   "prg.ai",
+   "pražská AI komunita a meetupy",
+   "https://prg.ai"
+  ],
+  [
+   "Elements of AI česky",
+   "bezplatný kurz základů AI",
+   "https://www.elementsofai.cz/"
+  ],
+  [
+   "Základka.ai",
+   "učí učitele základních škol pracovat s AI",
+   ""
+  ],
+  [
+   "CIIRC ČVUT",
+   "výzkum AI a robotiky",
+   "https://ciirc.cvut.cz"
+  ],
+  [
+   "AI Center ČVUT",
+   "Michal Pěchouček a tým",
+   "https://aic.fel.cvut.cz"
+  ],
+  [
+   "Machine Learning College",
+   "Jiří Materna",
+   "https://prg.ai/en/jiri-materna-en/"
+  ],
+  [
+   "Patrick Zandl",
+   "píše o AI na Marigold.cz",
+   "https://marigold.cz"
+  ],
+  [
+   "Keboola",
+   "Jiří Maňas, AI agenti ve firmách",
+   ""
+  ],
+  [
+   "ZČU AI web",
+   "podcast a osvěta Západočeské univerzity",
+   "https://aiweb.zcu.cz"
+  ],
+  [
+   "Petr Slavík",
+   "newsletter 5 tipů od Petra o AI nástrojích",
+   "https://5tipuodpetra.substack.com/"
+  ]
+ ],
+ "updated": "2026-12-29",
+ "pravidla": "Kurzy: od každého tvůrce nebo pořadatele jen jeden. Videa: od každého tvůrce nejvýš jedno za den. Výběr dne střídá tvůrce.",
+ "upOvereno": "2026-12-23",
+ "DOP": [
+  {
+   "id": "ai-v-kostce"
+  },
+  {
+   "id": "asociace-ai",
+   "u": "https://www.youtube.com/watch?v=FYLZzAdfNAU"
+  },
+  {
+   "id": "fantastic-future"
+  },
+  {
+   "id": "futurecast"
+  },
+  {
+   "id": "chytra-a-umela"
+  },
+  {
+   "id": "marek-bartos"
+  }
+ ],
+ "TAB": {
+  "datum": "2026-12-29",
+  "r": [
+   [
+    "Petr Mára",
+    226000,
+    "cs",
+    "Technologie, často AI",
+    "https://www.youtube.com/@petrmara"
+   ],
+   [
+    "AI v kostce",
+    71000,
+    "cs",
+    "Podcast o AI v praxi",
+    "https://www.youtube.com/@AIvkostce"
+   ],
+   [
+    "Zaujalo ma AI",
+    41300,
+    "sk",
+    "AI novinky a nástroje",
+    "https://www.youtube.com/@zaujalo-ma"
+   ],
+   [
+    "Marek Bartoš",
+    29000,
+    "cs",
+    "AI novinky a testy",
+    "https://www.youtube.com/@bartosmarek"
+   ],
+   [
+    "FutureCast",
+    23700,
+    "cs",
+    "AI, roboti, budoucnost",
+    "https://www.youtube.com/@FutureCast_cz"
+   ],
+   [
+    "AI Univerzita",
+    21400,
+    "cs",
+    "AI v práci a podnikání",
+    "https://www.youtube.com/@AIUniverzitacz"
+   ],
+   [
+    "Jirka Herník",
+    19900,
+    "cs",
+    "Technologie a AI",
+    "https://www.youtube.com/channel/UC9xyobUju3jFwbwT-Kbo-IA"
+   ],
+   [
+    "AI s rozumem",
+    14100,
+    "cs",
+    "Návody, AI agenti",
+    "https://www.youtube.com/@aisrozumem"
+   ],
+   [
+    "Chytrá a umělá",
+    12100,
+    "cs",
+    "AI v běžném životě",
+    "https://www.youtube.com/@Chytraumela"
+   ],
+   [
+    "TECH GUYS",
+    12100,
+    "cs",
+    "Technologie, často AI",
+    "https://www.youtube.com/@tech_guys"
+   ],
+   [
+    "Lucie Lenertová",
+    8050,
+    "cs",
+    "Python a práce s AI",
+    "https://www.youtube.com/@LucieLenertova"
+   ],
+   [
+    "Ctrl+Alt+AI",
+    7230,
+    "cs",
+    "Automatizace práce",
+    "https://www.youtube.com/@ctrlaltaicz"
+   ],
+   [
+    "Tomáš AI",
+    6780,
+    "cs",
+    "Automatizace, podnikání",
+    "https://www.youtube.com/@tomas-ai-cz"
+   ],
+   [
+    "Fantastic Future",
+    6610,
+    "cs",
+    "Podcast o technologiích",
+    "https://www.youtube.com/@fantasticfuturepodcast"
+   ],
+   [
+    "Jiří Benedikt",
+    5030,
+    "cs",
+    "AI v práci, návody",
+    "https://www.youtube.com/@JiriBenediktCom"
+   ],
+   [
+    "Martinova AI",
+    4670,
+    "cs",
+    "AI novinky",
+    "https://www.youtube.com/@Martin_AI_Boy"
+   ],
+   [
+    "AI pro všechny",
+    4240,
+    "cs",
+    "AI jednoduše",
+    "https://www.youtube.com/@AIprovšechny-p1t"
+   ],
+   [
+    "Filip Dřímalka",
+    3920,
+    "cs",
+    "AI a budoucnost práce",
+    "https://www.youtube.com/@drimalkafilip"
+   ],
+   [
+    "CZECH CYBER TV",
+    3870,
+    "cs",
+    "Kyberbezpečnost a AI",
+    "https://www.youtube.com/@CZECHCYBERTV"
+   ],
+   [
+    "Umělá inteligence pro každého",
+    3490,
+    "cs",
+    "AI v práci i doma",
+    "https://www.youtube.com/@umelainteligenceprokazdeho"
+   ],
+   [
+    "Jindrove",
+    3350,
+    "cs",
+    "Technologie a AI",
+    "https://www.youtube.com/@Jindrove"
+   ],
+   [
+    "Naučíme AI",
+    3100,
+    "cs",
+    "Podcast o AI v praxi",
+    "https://www.youtube.com/@NaucimeAI"
+   ],
+   [
+    "MARTYX",
+    3070,
+    "sk",
+    "AI nástroje a návody",
+    "https://www.youtube.com/@martyx-academy"
+   ],
+   [
+    "Matěj Polívka",
+    2770,
+    "cs",
+    "Claude, agenti, aplikace",
+    "https://www.youtube.com/@cr8automations"
+   ],
+   [
+    "Marek Liška",
+    2590,
+    "cs",
+    "Tvorba aplikací s AI",
+    "https://www.youtube.com/@marekliskacz"
+   ],
+   [
+    "Nový Druh",
+    2570,
+    "cs",
+    "Příběhy o AI",
+    "https://www.youtube.com/@NovyDruhAI"
+   ],
+   [
+    "AI ta Krajta",
+    2030,
+    "cs",
+    "Podcast pro programátory",
+    "https://www.youtube.com/@aitakrajta_tv"
+   ],
+   [
+    "Zdenka, AI bez chaosu",
+    1870,
+    "cs",
+    "AI pro netechniky",
+    "https://www.youtube.com/@zdenkaaibezchaosu"
+   ],
+   [
+    "Česká asociace umělé inteligence",
+    1850,
+    "cs",
+    "Webináře pro firmy",
+    "https://www.youtube.com/@asociaceai"
+   ],
+   [
+    "AI dětem",
+    885,
+    "cs",
+    "AI ve škole",
+    "https://www.youtube.com/@aidetemcz"
+   ]
+  ]
+ }
+}

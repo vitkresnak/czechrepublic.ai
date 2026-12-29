@@ -1,10 +1,10 @@
 {
- "datum": "2026-12-24",
+ "datum": "2026-12-28",
  "firmy": [
-  {"n": "Alphabet (Google)", "t": "GOOGL", "cena": 292.91, "zmena": 1.21},
-  {"n": "Microsoft", "t": "MSFT", "cena": 466.63, "zmena": 1.40},
-  {"n": "Nvidia", "t": "NVDA", "cena": 141.83, "zmena": 0.72},
-  {"n": "Amazon", "t": "AMZN", "cena": 274.21, "zmena": 0.35},
-  {"n": "SpaceX (xAI)", "t": "SPCX", "cena": 155.15, "zmena": 0.15}
+  {"n": "Alphabet (Google)", "t": "GOOGL", "cena": 290.16, "zmena": -0.94},
+  {"n": "Microsoft", "t": "MSFT", "cena": 463.73, "zmena": -0.62},
+  {"n": "Nvidia", "t": "NVDA", "cena": 141.85, "zmena": 0.01},
+  {"n": "Amazon", "t": "AMZN", "cena": 274.04, "zmena": -0.06},
+  {"n": "SpaceX (xAI)", "t": "SPCX", "cena": 154.47, "zmena": -0.44}
  ]
 }

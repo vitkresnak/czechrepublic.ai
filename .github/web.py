@@ -16,6 +16,7 @@ ROBOTI = ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'Claude-SearchBot', 'Claude
 # Z jakych adres smi stranka neco nacist. Cokoli jineho prohlizec zablokuje.
 CSP = ("default-src 'none'; script-src {skripty}; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
        "font-src https://fonts.gstatic.com; img-src 'self' data: https://static.wixstatic.com https://i.ytimg.com; "
+       "frame-src https://www.youtube-nocookie.com; "
        "connect-src 'self' https://www.wixapis.com https://api.country.is {zdroj}; base-uri 'none'; form-action 'none'; object-src 'none'")
 
 
@@ -70,7 +71,7 @@ def zdroje():
     assert 'index.html' in seznam and len(seznam) < 200
     nove = {}
     for cesta in seznam:
-        assert re.fullmatch(r'[a-z0-9][a-z0-9/_-]*\.(html|json|svg|css|js|txt)', cesta), cesta
+        assert re.fullmatch(r'[a-z0-9][a-z0-9/_-]*\.(html|json|svg|css|js|txt|jpg)', cesta), cesta
         obsah = stahni(cesta)
         if cesta.endswith('.json'):
             bezpecne(json.loads(obsah), cesta)

@@ -33,8 +33,54 @@ def bezpecne(data, kde):
         assert not re.match(r'[\s\x00-\x20]*(javascript|data|vbscript|file|blob)\s*:', data, re.I), f'Podezrely odkaz: {kde}'
 
 
-def zabezpec(html):
+def uprav_html(html, cesta=''):
+    """Drobne opravy pro SEO a sdileni, ktere maji prezit aktualizaci z Wixu."""
+    # Odkazy na druhy web enginery.ai maji vest na ostrou domenu misto testovaci adresy Wixu.
+    html = html.replace('https://headless-oyckqyqfolz-growsign-1408.wix-site-host.com', 'https://enginery.ai')
+    # Na uzsich tabletech (kolem 769 px) se menu zalomi na druhy radek; zmensime odsazeni.
+    if 'id="seo-css"' not in html and '</head>' in html:
+        styl = '<style id="seo-css">@media(min-width:680px) and (max-width:1060px){nav{margin-inline:-5px}nav a{padding:12px 5px;font-size:14px}}</style>'
+        html = html.replace('</head>', styl + '\n</head>', 1)
+    # Nahledovy obrazek pro sdileni (Open Graph + Twitter/X karta), pokud uz ho stranka nema.
+    hlavicka = re.search(r'<head>(.*?)</head>', html, re.S)
+    if hlavicka and 'property="og:image"' not in hlavicka[1]:
+        obr = WEB + ('/img/model-7.jpg' if cesta.startswith('clanky/model-7/') else '/momenty.jpg')
+        tit = re.search(r'<title[^>]*>(.*?)</title>', hlavicka[1], re.S)
+        pop = re.search(r'<meta[^>]*name="description"[^>]*content="([^"]*)"', hlavicka[1])
+        tagy = [f'<meta property="og:image" content="{obr}">']
+        if 'name="twitter:card"' not in hlavicka[1]:
+            tagy.append('<meta name="twitter:card" content="summary_large_image">')
+            if tit:
+                tagy.append(f'<meta name="twitter:title" content="{tit[1].strip()}">')
+            if pop:
+                tagy.append(f'<meta name="twitter:description" content="{pop[1]}">')
+            tagy.append(f'<meta name="twitter:image" content="{obr}">')
+        html = html.replace('</head>', '\n'.join(tagy) + '\n</head>', 1)
+    # Strukturovana data Article pro clanek o Modelu 7.
+    if cesta == 'clanky/model-7/index.html' and '"@type":"Article"' not in html and '</head>' in html:
+        tit = re.search(r'<title[^>]*>(.*?)</title>', html, re.S)
+        pop = re.search(r'<meta[^>]*name="description"[^>]*content="([^"]*)"', html)
+        clanek = {
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            'headline': tit[1].strip() if tit else 'Model 7 od Anthropicu',
+            'description': pop[1] if pop else '',
+            'image': [WEB + '/img/model-7.jpg'],
+            'inLanguage': 'cs',
+            'datePublished': '2026-12-30',
+            'dateModified': '2026-12-30',
+            'author': {'@id': WEB + '/#org'},
+            'publisher': {'@id': WEB + '/#org'},
+            'mainEntityOfPage': WEB + '/clanky/model-7/',
+        }
+        ld = '<script type="application/ld+json">' + json.dumps(clanek, ensure_ascii=False) + '</script>'
+        html = html.replace('</head>', ld + '\n</head>', 1)
+    return html
+
+
+def zabezpec(html, cesta=''):
     """Prida pravidla CSP: spusti se jen skripty, ktere ve strance opravdu jsou."""
+    html = uprav_html(html, cesta)
     skripty = [m[1] for m in re.finditer(r'<script(?![^>]*(?:src=|ld\+json))[^>]*>(.*?)</script>', html, re.S)]
     otisky = ' '.join("'sha256-" + base64.b64encode(hashlib.sha256(x.encode()).digest()).decode() + "'" for x in skripty) or "'none'"
     znacky = (f'<meta http-equiv="Content-Security-Policy" content="{CSP.format(skripty=otisky, zdroj=ZDROJ)}">'
@@ -80,6 +126,18 @@ def zdroje():
             assert text.lstrip().lower().startswith('<!doctype html') and '</html>' in text and len(text) > 5000, cesta
             obsah = text.encode()
         nove[cesta] = obsah
+    # Stahne i obrazky v /img/ zminene v HTML, ktere obcas chybi v soubory.json (napr. img/model-7.jpg).
+    extra = set()
+    for cesta, obsah in nove.items():
+        if cesta.endswith('.html'):
+            for m in re.findall(r'["\']/?(img/[a-z0-9][a-z0-9/_-]*\.(?:jpg|jpeg|png|svg|webp))["\']', obsah.decode(), re.I):
+                if m not in nove:
+                    extra.add(m)
+    for img in sorted(extra):
+        try:
+            nove[img] = stahni(img)
+        except OSError as chyba:
+            print(f'Volitelny obrazek {img} se nepodarilo stahnout: {chyba}', flush=True)
     return nove
 
 
@@ -104,7 +162,7 @@ def vykresli(nove, stranky):
             assert '<h1' in html and '</html>' in html and 'rel="canonical"' in html, klic
             assert '127.0.0.1' not in html and html.count('<head>') == 1, klic
             html = re.sub(r'((?:href|src)=")(?=[a-z0-9_-]+(?:/[a-z0-9_-]+)*\.(?:svg|png|jpg|css|js)")', r'\1/', html)
-            hotove[cesta + 'index.html'] = zabezpec(html.strip() + '\n')
+            hotove[cesta + 'index.html'] = zabezpec(html.strip() + '\n', cesta + 'index.html')
         server.shutdown()
         return hotove
 
@@ -119,7 +177,11 @@ def main():
     stranky = json.loads(nove['stranky.json']) if 'stranky.json' in nove else None
     for cesta in nove:
         if cesta.endswith('.html'):
-            vystup[cesta] = zabezpec(nove[cesta].decode())
+            vystup[cesta] = zabezpec(nove[cesta].decode(), cesta)
+    if 'llms.txt' in vystup:
+        llms = vystup['llms.txt'].decode()
+        llms = llms.replace(ZDROJ + '/)', WEB + '/)').replace(ZDROJ + '/sitemap.xml', WEB + '/sitemap.xml')
+        vystup['llms.txt'] = llms.encode()
     if stranky:
         vystup.update(vykresli(nove, stranky))
         adresy = [WEB + '/' + cesta for _, cesta in stranky]

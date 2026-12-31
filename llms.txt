@@ -1,10 +1,10 @@
 # czechrepublic.ai
 
 ## Homepage link
-- [home](https://headless-cnbdapiairr-growsign-1408.wix-site-host.com/)
+- [home](https://czechrepublic.ai/)
 
 ## Sitemap
-- [Sitemap](https://headless-cnbdapiairr-growsign-1408.wix-site-host.com/sitemap.xml)
+- [Sitemap](https://czechrepublic.ai/sitemap.xml)
 
 ## AI Agent Access
 
